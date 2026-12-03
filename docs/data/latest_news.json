@@ -1,7 +1,27 @@
 {
-  "generated_at_utc": "2026-12-02T08:28:10+00:00",
+  "generated_at_utc": "2026-12-03T10:28:26+00:00",
   "lookback_hours": 72,
   "items": [
+    {
+      "title": "Artificial Intelligence Consortium Report 2026",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026",
+      "published_utc": "2026-12-03T10:00:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Bank of England submission to the Treasury Committee Inquiry:",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/paper/2026/boe-submission-to-the-treasury-committee-inquiry",
+      "published_utc": "2026-12-02T00:00:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
     {
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "source": "Federal Reserve",
@@ -37,26 +57,6 @@
       "source": "Bank of England",
       "link": "https://www.bankofengland.co.uk/report/2026/annual-update-2026",
       "published_utc": "2026-12-01T11:35:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Money markets matter: a bond market perspective − speech by Matt Roberts-Sklar",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/speech/2026/november/matt-roberts-sklar-speech-at-the-icma-secondary-market-forum",
-      "published_utc": "2026-11-30T10:15:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Bank of England statement: Bank Sepah International Plc",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
-      "published_utc": "2026-11-30T09:30:00+00:00",
       "categories": [
         "financial_stability",
         "institutions"
