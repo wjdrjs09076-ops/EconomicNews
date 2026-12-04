@@ -1,12 +1,32 @@
 {
-  "generated_at_utc": "2026-12-03T10:28:26+00:00",
+  "generated_at_utc": "2026-12-04T07:11:40+00:00",
   "lookback_hours": 72,
   "items": [
+    {
+      "title": "Bank of England Weekly Report 2 December 2026",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/weekly-report/2026/2-december-2026",
+      "published_utc": "2026-12-03T15:00:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
     {
       "title": "Artificial Intelligence Consortium Report 2026",
       "source": "Bank of England",
       "link": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026",
       "published_utc": "2026-12-03T10:00:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Basel Committee review of prudential standard for banks’ cryptoasset exposures",
+      "source": "BIS",
+      "link": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+      "published_utc": "2026-12-03T00:00:00+00:00",
       "categories": [
         "financial_stability",
         "institutions"
