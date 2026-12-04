@@ -1,7 +1,16 @@
 {
-  "generated_at_utc": "2026-12-04T15:53:38+00:00",
+  "generated_at_utc": "2026-12-04T22:47:18+00:00",
   "lookback_hours": 72,
   "items": [
+    {
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "published_utc": "2026-12-04T21:30:00+00:00",
+      "categories": [
+        "institutions"
+      ]
+    },
     {
       "title": "Estimating second-round effects in the UK with the Bernanke-Blanchard model",
       "source": "Bank of England",
@@ -88,16 +97,6 @@
       "source": "Bank of England",
       "link": "https://www.bankofengland.co.uk/paper/2026/boe-submission-to-the-treasury-committee-inquiry",
       "published_utc": "2026-12-02T00:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "source": "Federal Reserve",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "published_utc": "2026-12-01T21:00:00+00:00",
       "categories": [
         "financial_stability",
         "institutions"
