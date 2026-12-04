@@ -1,7 +1,58 @@
 {
-  "generated_at_utc": "2026-12-04T07:11:40+00:00",
+  "generated_at_utc": "2026-12-04T15:53:38+00:00",
   "lookback_hours": 72,
   "items": [
+    {
+      "title": "Estimating second-round effects in the UK with the Bernanke-Blanchard model",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/macro-technical-paper/2026/estimating-second-round-effects-in-the-uk-with-the-bernanke-blanchard-model",
+      "published_utc": "2026-12-04T14:01:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Dire straits: maritime oil supply shocks and inflation",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/working-paper/2026/dire-straits-maritime-oil-supply-shocks-and-inflation",
+      "published_utc": "2026-12-04T14:00:00+00:00",
+      "categories": [
+        "inflation",
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Forecasting macroeconomic risks in the UK",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/macro-technical-paper/2026/forecasting-macroeconomic-risks-in-the-uk",
+      "published_utc": "2026-12-04T14:00:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
+      "published_utc": "2026-12-04T12:00:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Monthly Decision Maker Panel data - November 2026",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/decision-maker-panel/2026/november-2026",
+      "published_utc": "2026-12-04T09:30:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
     {
       "title": "Bank of England Weekly Report 2 December 2026",
       "source": "Bank of England",
@@ -47,36 +98,6 @@
       "source": "Federal Reserve",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
       "published_utc": "2026-12-01T21:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
-      "published_utc": "2026-12-01T13:17:16+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Sparks catching and damp squibs: where could we be really wrong? – speech by Sarah Breeden",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/speech/2026/december/sarah-breeden-speech-at-the-society-of-professional-economists-annual-conference",
-      "published_utc": "2026-12-01T13:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "RTGS and CHAPS annual update 2026",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/report/2026/annual-update-2026",
-      "published_utc": "2026-12-01T11:35:00+00:00",
       "categories": [
         "financial_stability",
         "institutions"
