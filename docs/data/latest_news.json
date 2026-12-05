@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T22:47:18+00:00",
+  "generated_at_utc": "2026-12-05T03:51:52+00:00",
   "lookback_hours": 72,
   "items": [
     {
@@ -87,16 +87,6 @@
       "source": "BIS",
       "link": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
       "published_utc": "2026-12-03T00:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Bank of England submission to the Treasury Committee Inquiry:",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/paper/2026/boe-submission-to-the-treasury-committee-inquiry",
-      "published_utc": "2026-12-02T00:00:00+00:00",
       "categories": [
         "financial_stability",
         "institutions"
