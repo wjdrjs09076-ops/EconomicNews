@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T09:40:25+00:00",
+  "generated_at_utc": "2026-12-06T18:13:48+00:00",
   "lookback_hours": 72,
   "items": [
     {
@@ -57,26 +57,6 @@
       "source": "Bank of England",
       "link": "https://www.bankofengland.co.uk/decision-maker-panel/2026/november-2026",
       "published_utc": "2026-12-04T09:30:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Bank of England Weekly Report 2 December 2026",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/weekly-report/2026/2-december-2026",
-      "published_utc": "2026-12-03T15:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Artificial Intelligence Consortium Report 2026",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026",
-      "published_utc": "2026-12-03T10:00:00+00:00",
       "categories": [
         "financial_stability",
         "institutions"
