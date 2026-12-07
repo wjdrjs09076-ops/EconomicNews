@@ -1,64 +1,43 @@
 {
-  "generated_at_utc": "2026-12-07T07:59:16+00:00",
+  "generated_at_utc": "2026-12-07T21:26:48+00:00",
   "lookback_hours": 72,
   "items": [
+    {
+      "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
+      "published_utc": "2026-12-07T09:15:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+      "published_utc": "2026-12-07T08:30:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "A pathway to the UK’s future settlement regime",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime",
+      "published_utc": "2026-12-07T08:30:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
     {
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
       "source": "Federal Reserve",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
       "published_utc": "2026-12-04T21:30:00+00:00",
       "categories": [
-        "institutions"
-      ]
-    },
-    {
-      "title": "Estimating second-round effects in the UK with the Bernanke-Blanchard model",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/macro-technical-paper/2026/estimating-second-round-effects-in-the-uk-with-the-bernanke-blanchard-model",
-      "published_utc": "2026-12-04T14:01:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Dire straits: maritime oil supply shocks and inflation",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/working-paper/2026/dire-straits-maritime-oil-supply-shocks-and-inflation",
-      "published_utc": "2026-12-04T14:00:00+00:00",
-      "categories": [
-        "inflation",
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Forecasting macroeconomic risks in the UK",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/macro-technical-paper/2026/forecasting-macroeconomic-risks-in-the-uk",
-      "published_utc": "2026-12-04T14:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
-      "published_utc": "2026-12-04T12:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Monthly Decision Maker Panel data - November 2026",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/decision-maker-panel/2026/november-2026",
-      "published_utc": "2026-12-04T09:30:00+00:00",
-      "categories": [
-        "financial_stability",
         "institutions"
       ]
     }
