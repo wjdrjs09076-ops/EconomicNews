@@ -1,7 +1,25 @@
 {
-  "generated_at_utc": "2026-12-09T17:53:56+00:00",
+  "generated_at_utc": "2026-12-10T07:09:26+00:00",
   "lookback_hours": 72,
   "items": [
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_utc": "2026-12-09T19:00:00+00:00",
+      "categories": [
+        "institutions"
+      ]
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "published_utc": "2026-12-09T19:00:00+00:00",
+      "categories": [
+        "institutions"
+      ]
+    },
     {
       "title": "First meeting of the Systemic Resilience Council",
       "source": "Bank of England",
