@@ -1,7 +1,37 @@
 {
-  "generated_at_utc": "2026-12-10T07:09:26+00:00",
+  "generated_at_utc": "2026-12-10T23:59:55+00:00",
   "lookback_hours": 72,
   "items": [
+    {
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "published_utc": "2026-12-10T16:45:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Bank of England Weekly Report 9 December 2026",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/weekly-report/2026/9-december-2026",
+      "published_utc": "2026-12-10T15:00:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "The Bank of England’s wholesale cash distribution market oversight regime - Annual Report 2026",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/banknotes/wholesale-cash-supervision/the-boes-wholesale-cash-distribution-market-oversight-regime-annual-report-2026",
+      "published_utc": "2026-12-10T14:00:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
     {
       "title": "Federal Reserve issues FOMC statement",
       "source": "Federal Reserve",
@@ -35,36 +65,6 @@
       "source": "BIS",
       "link": "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and",
       "published_utc": "2026-12-08T00:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
-      "published_utc": "2026-12-07T09:15:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
-      "published_utc": "2026-12-07T08:30:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "A pathway to the UK’s future settlement regime",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime",
-      "published_utc": "2026-12-07T08:30:00+00:00",
       "categories": [
         "financial_stability",
         "institutions"
