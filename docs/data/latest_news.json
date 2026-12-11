@@ -1,7 +1,48 @@
 {
-  "generated_at_utc": "2026-12-10T23:59:55+00:00",
+  "generated_at_utc": "2026-12-11T13:59:49+00:00",
   "lookback_hours": 72,
   "items": [
+    {
+      "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+      "published_utc": "2026-12-11T10:00:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Payments: building connections − speech by Victoria Cleland",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/speech/2026/december/victoria-cleland-cls-fx-market-leaders-shaping-fx-event-london",
+      "published_utc": "2026-12-11T10:00:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Agents' summary of business conditions - December 2026",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/agents-summary/2026/december-2026",
+      "published_utc": "2026-12-11T09:30:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Bank of England/Savanta Inflation Attitudes Survey - November 2026",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/inflation-attitudes-survey/2026/november-2026",
+      "published_utc": "2026-12-11T09:30:00+00:00",
+      "categories": [
+        "inflation",
+        "financial_stability",
+        "institutions"
+      ]
+    },
     {
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
       "source": "Federal Reserve",
@@ -55,16 +96,6 @@
       "source": "Bank of England",
       "link": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
       "published_utc": "2026-12-09T15:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision",
-      "source": "BIS",
-      "link": "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and",
-      "published_utc": "2026-12-08T00:00:00+00:00",
       "categories": [
         "financial_stability",
         "institutions"
