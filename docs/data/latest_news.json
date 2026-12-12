@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T06:56:42+00:00",
+  "generated_at_utc": "2026-12-12T22:51:00+00:00",
   "lookback_hours": 72,
   "items": [
     {
@@ -109,34 +109,6 @@
       "source": "Bank of England",
       "link": "https://www.bankofengland.co.uk/banknotes/wholesale-cash-supervision/the-boes-wholesale-cash-distribution-market-oversight-regime-annual-report-2026",
       "published_utc": "2026-12-10T14:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Federal Reserve issues FOMC statement",
-      "source": "Federal Reserve",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "published_utc": "2026-12-09T19:00:00+00:00",
-      "categories": [
-        "institutions"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "source": "Federal Reserve",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "published_utc": "2026-12-09T19:00:00+00:00",
-      "categories": [
-        "institutions"
-      ]
-    },
-    {
-      "title": "First meeting of the Systemic Resilience Council",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
-      "published_utc": "2026-12-09T15:00:00+00:00",
       "categories": [
         "financial_stability",
         "institutions"
