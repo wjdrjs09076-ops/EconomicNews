@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T01:23:13+00:00",
+  "generated_at_utc": "2026-12-14T15:51:44+00:00",
   "lookback_hours": 72,
   "items": [
     {
@@ -8,78 +8,6 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
       "published_utc": "2026-12-11T16:00:00+00:00",
       "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Global determinacy according to HANK",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/working-paper/2026/global-determinacy-according-to-hank",
-      "published_utc": "2026-12-11T14:02:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Credit constraints on firms matter for the transmission of household credit shocks",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/working-paper/2026/credit-constraints-on-firms-matter-for-the-transmission-of-household-credit-shocks",
-      "published_utc": "2026-12-11T14:01:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "We just ran thousands of local projections: here is what we learned about monetary policy",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/working-paper/2026/ran-thousands-of-local-projections-what-we-learned-about-monetary-policy",
-      "published_utc": "2026-12-11T14:00:00+00:00",
-      "categories": [
-        "rates",
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
-      "published_utc": "2026-12-11T10:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Payments: building connections − speech by Victoria Cleland",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/speech/2026/december/victoria-cleland-cls-fx-market-leaders-shaping-fx-event-london",
-      "published_utc": "2026-12-11T10:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Agents' summary of business conditions - December 2026",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/agents-summary/2026/december-2026",
-      "published_utc": "2026-12-11T09:30:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Bank of England/Savanta Inflation Attitudes Survey - November 2026",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/inflation-attitudes-survey/2026/november-2026",
-      "published_utc": "2026-12-11T09:30:00+00:00",
-      "categories": [
-        "inflation",
         "financial_stability",
         "institutions"
       ]
