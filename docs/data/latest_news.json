@@ -1,12 +1,43 @@
 {
-  "generated_at_utc": "2026-12-14T15:51:44+00:00",
+  "generated_at_utc": "2026-12-15T12:15:07+00:00",
   "lookback_hours": 72,
   "items": [
     {
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "source": "Federal Reserve",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "published_utc": "2026-12-11T16:00:00+00:00",
+      "title": "The Bank of England’s response to the Independent Evaluation Office’s evaluation of the Bank’s approach to FMIs",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis/boes-response-to-the-ieos-evaluation-of-the-banks-approach-to-fmis",
+      "published_utc": "2026-12-15T10:30:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Evaluation of the Bank’s approach to supervising Financial Market Infrastructure",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis",
+      "published_utc": "2026-12-15T10:30:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Final sterling-denominated systemic stablecoins policy statement and Code of Practice",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+      "published_utc": "2026-12-15T09:30:00+00:00",
+      "categories": [
+        "fx",
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset standards",
+      "source": "BIS",
+      "link": "https://www.bis.org/media-releases/20261215-basel-committee-finds-hong-kong-sar-compliant-basel-iii-credit-and-operational-risk-weighted",
+      "published_utc": "2026-12-15T00:00:00+00:00",
       "categories": [
         "financial_stability",
         "institutions"
