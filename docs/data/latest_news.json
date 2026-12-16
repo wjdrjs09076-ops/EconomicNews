@@ -1,7 +1,27 @@
 {
-  "generated_at_utc": "2026-12-16T05:57:21+00:00",
+  "generated_at_utc": "2026-12-16T16:36:41+00:00",
   "lookback_hours": 72,
   "items": [
+    {
+      "title": "Index-linked Treasury Stock",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+      "published_utc": "2026-12-16T14:30:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Announcement of the publication of the Governor's interview transcript",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+      "published_utc": "2026-12-16T10:00:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
     {
       "title": "The Bank of England’s response to the Independent Evaluation Office’s evaluation of the Bank’s approach to FMIs",
       "source": "Bank of England",
