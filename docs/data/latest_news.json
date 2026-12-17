@@ -1,7 +1,80 @@
 {
-  "generated_at_utc": "2026-12-17T09:50:10+00:00",
+  "generated_at_utc": "2026-12-17T16:06:08+00:00",
   "lookback_hours": 72,
   "items": [
+    {
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "published_utc": "2026-12-17T16:00:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "published_utc": "2026-12-17T16:00:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Bank of England Weekly Report 16 December 2026",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/weekly-report/2026/16-december-2026",
+      "published_utc": "2026-12-17T15:03:48+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+      "published_utc": "2026-12-17T15:00:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "published_utc": "2026-12-17T12:00:00+00:00",
+      "categories": [
+        "rates",
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+      "published_utc": "2026-12-17T12:00:00+00:00",
+      "categories": [
+        "inflation",
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Monetary Policy Committee dates for 2028",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+      "published_utc": "2026-12-17T12:00:00+00:00",
+      "categories": [
+        "rates",
+        "financial_stability",
+        "institutions"
+      ]
+    },
     {
       "title": "Index-linked Treasury Stock",
       "source": "Bank of England",
