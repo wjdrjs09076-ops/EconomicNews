@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T23:45:59+00:00",
+  "generated_at_utc": "2026-12-18T02:45:35+00:00",
   "lookback_hours": 72,
   "items": [
     {
@@ -133,16 +133,6 @@
       "published_utc": "2026-12-15T09:30:00+00:00",
       "categories": [
         "fx",
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset standards",
-      "source": "BIS",
-      "link": "https://www.bis.org/media-releases/20261215-basel-committee-finds-hong-kong-sar-compliant-basel-iii-credit-and-operational-risk-weighted",
-      "published_utc": "2026-12-15T00:00:00+00:00",
-      "categories": [
         "financial_stability",
         "institutions"
       ]
