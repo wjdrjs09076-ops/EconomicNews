@@ -1,7 +1,70 @@
 {
-  "generated_at_utc": "2026-12-18T08:50:45+00:00",
+  "generated_at_utc": "2026-12-18T15:25:06+00:00",
   "lookback_hours": 72,
   "items": [
+    {
+      "title": "Sector-specific household inflation uncertainty and monetary policy",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy",
+      "published_utc": "2026-12-18T14:02:00+00:00",
+      "categories": [
+        "rates",
+        "inflation",
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Unpacking firm wage-setting using open-text data",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data",
+      "published_utc": "2026-12-18T14:01:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Drivers of credit risk of leveraged corporates",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/working-paper/2026/drivers-of-credit-risk-of-leveraged-corporates",
+      "published_utc": "2026-12-18T14:00:00+00:00",
+      "categories": [
+        "rates",
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Market Participants Survey results - December 2026",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/markets/market-intelligence/survey-results/2026/market-participants-survey-results-december-2026",
+      "published_utc": "2026-12-18T12:00:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+      "published_utc": "2026-12-18T10:00:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
+      "title": "Five reasons for 50 − speech by Catherine L. Mann",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/speech/2026/december/five-reasons-for-50-speech-by-catherine-l-mann",
+      "published_utc": "2026-12-18T10:00:00+00:00",
+      "categories": [
+        "financial_stability",
+        "institutions"
+      ]
+    },
     {
       "title": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
       "source": "BIS",
@@ -65,6 +128,17 @@
       ]
     },
     {
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "published_utc": "2026-12-17T12:00:00+00:00",
+      "categories": [
+        "rates",
+        "financial_stability",
+        "institutions"
+      ]
+    },
+    {
       "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
       "source": "Bank of England",
       "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
@@ -79,17 +153,6 @@
       "title": "Monetary Policy Committee dates for 2028",
       "source": "Bank of England",
       "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
-      "published_utc": "2026-12-17T12:00:00+00:00",
-      "categories": [
-        "rates",
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "published_utc": "2026-12-17T12:00:00+00:00",
       "categories": [
         "rates",
@@ -113,37 +176,6 @@
       "link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
       "published_utc": "2026-12-16T10:00:00+00:00",
       "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "The Bank of England’s response to the Independent Evaluation Office’s evaluation of the Bank’s approach to FMIs",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis/boes-response-to-the-ieos-evaluation-of-the-banks-approach-to-fmis",
-      "published_utc": "2026-12-15T10:30:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Evaluation of the Bank’s approach to supervising Financial Market Infrastructure",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis",
-      "published_utc": "2026-12-15T10:30:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Final sterling-denominated systemic stablecoins policy statement and Code of Practice",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
-      "published_utc": "2026-12-15T09:30:00+00:00",
-      "categories": [
-        "fx",
         "financial_stability",
         "institutions"
       ]
