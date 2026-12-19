@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T13:35:21+00:00",
+  "generated_at_utc": "2026-12-19T17:50:00+00:00",
   "lookback_hours": 72,
   "items": [
     {
@@ -156,16 +156,6 @@
       "published_utc": "2026-12-17T12:00:00+00:00",
       "categories": [
         "rates",
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Index-linked Treasury Stock",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
-      "published_utc": "2026-12-16T14:30:00+00:00",
-      "categories": [
         "financial_stability",
         "institutions"
       ]
