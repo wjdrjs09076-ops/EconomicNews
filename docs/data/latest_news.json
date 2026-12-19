@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T07:42:42+00:00",
+  "generated_at_utc": "2026-12-19T13:35:21+00:00",
   "lookback_hours": 72,
   "items": [
     {
@@ -165,16 +165,6 @@
       "source": "Bank of England",
       "link": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
       "published_utc": "2026-12-16T14:30:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Announcement of the publication of the Governor's interview transcript",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
-      "published_utc": "2026-12-16T10:00:00+00:00",
       "categories": [
         "financial_stability",
         "institutions"
