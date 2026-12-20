@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T07:52:46+00:00",
+  "generated_at_utc": "2026-12-20T13:50:09+00:00",
   "lookback_hours": 72,
   "items": [
     {
@@ -123,39 +123,6 @@
       "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
       "published_utc": "2026-12-17T15:00:00+00:00",
       "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "published_utc": "2026-12-17T12:00:00+00:00",
-      "categories": [
-        "rates",
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
-      "published_utc": "2026-12-17T12:00:00+00:00",
-      "categories": [
-        "inflation",
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Monetary Policy Committee dates for 2028",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
-      "published_utc": "2026-12-17T12:00:00+00:00",
-      "categories": [
-        "rates",
         "financial_stability",
         "institutions"
       ]
