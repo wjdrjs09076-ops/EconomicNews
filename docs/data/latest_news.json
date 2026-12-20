@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T13:50:09+00:00",
+  "generated_at_utc": "2026-12-20T17:57:54+00:00",
   "lookback_hours": 72,
   "items": [
     {
@@ -83,46 +83,6 @@
       "published_utc": "2026-12-17T20:30:00+00:00",
       "categories": [
         "fx",
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "source": "Federal Reserve",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-      "published_utc": "2026-12-17T16:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "source": "Federal Reserve",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-      "published_utc": "2026-12-17T16:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Bank of England Weekly Report 16 December 2026",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/weekly-report/2026/16-december-2026",
-      "published_utc": "2026-12-17T15:03:48+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
-      "published_utc": "2026-12-17T15:00:00+00:00",
-      "categories": [
         "financial_stability",
         "institutions"
       ]
