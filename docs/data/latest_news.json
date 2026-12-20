@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T17:57:54+00:00",
+  "generated_at_utc": "2026-12-20T21:00:55+00:00",
   "lookback_hours": 72,
   "items": [
     {
@@ -70,17 +70,6 @@
       "source": "BIS",
       "link": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
       "published_utc": "2026-12-18T00:00:00+00:00",
-      "categories": [
-        "fx",
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "source": "Federal Reserve",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-      "published_utc": "2026-12-17T20:30:00+00:00",
       "categories": [
         "fx",
         "financial_stability",
