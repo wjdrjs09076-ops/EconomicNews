@@ -1,36 +1,23 @@
 {
-  "generated_at_utc": "2026-12-21T13:33:08+00:00",
+  "generated_at_utc": "2026-12-21T21:48:00+00:00",
   "lookback_hours": 72,
   "items": [
     {
-      "title": "Sector-specific household inflation uncertainty and monetary policy",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy",
-      "published_utc": "2026-12-18T14:02:00+00:00",
-      "categories": [
-        "rates",
-        "inflation",
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Unpacking firm wage-setting using open-text data",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data",
-      "published_utc": "2026-12-18T14:01:00+00:00",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "published_utc": "2026-12-21T21:00:00+00:00",
       "categories": [
         "financial_stability",
         "institutions"
       ]
     },
     {
-      "title": "Drivers of credit risk of leveraged corporates",
+      "title": "Minutes of the Money Market Committee meeting – December 2026",
       "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/working-paper/2026/drivers-of-credit-risk-of-leveraged-corporates",
-      "published_utc": "2026-12-18T14:00:00+00:00",
+      "link": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+      "published_utc": "2026-12-21T12:38:39+00:00",
       "categories": [
-        "rates",
         "financial_stability",
         "institutions"
       ]
