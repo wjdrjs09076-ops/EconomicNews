@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T05:43:54+00:00",
+  "generated_at_utc": "2026-12-21T13:33:08+00:00",
   "lookback_hours": 72,
   "items": [
     {
@@ -31,36 +31,6 @@
       "published_utc": "2026-12-18T14:00:00+00:00",
       "categories": [
         "rates",
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Market Participants Survey results - December 2026",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/markets/market-intelligence/survey-results/2026/market-participants-survey-results-december-2026",
-      "published_utc": "2026-12-18T12:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
-      "published_utc": "2026-12-18T10:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Five reasons for 50 − speech by Catherine L. Mann",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/speech/2026/december/five-reasons-for-50-speech-by-catherine-l-mann",
-      "published_utc": "2026-12-18T10:00:00+00:00",
-      "categories": [
         "financial_stability",
         "institutions"
       ]
