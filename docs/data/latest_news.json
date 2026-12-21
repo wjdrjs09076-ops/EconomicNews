@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T21:00:55+00:00",
+  "generated_at_utc": "2026-12-21T00:16:10+00:00",
   "lookback_hours": 72,
   "items": [
     {
@@ -61,17 +61,6 @@
       "link": "https://www.bankofengland.co.uk/speech/2026/december/five-reasons-for-50-speech-by-catherine-l-mann",
       "published_utc": "2026-12-18T10:00:00+00:00",
       "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
-      "source": "BIS",
-      "link": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
-      "published_utc": "2026-12-18T00:00:00+00:00",
-      "categories": [
-        "fx",
         "financial_stability",
         "institutions"
       ]
