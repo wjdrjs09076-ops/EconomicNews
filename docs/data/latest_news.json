@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T06:49:03+00:00",
+  "generated_at_utc": "2026-12-24T14:26:55+00:00",
   "lookback_hours": 72,
   "items": [
     {
@@ -27,16 +27,6 @@
       "source": "Federal Reserve",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
       "published_utc": "2026-12-21T21:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Minutes of the Money Market Committee meeting – December 2026",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
-      "published_utc": "2026-12-21T12:38:39+00:00",
       "categories": [
         "financial_stability",
         "institutions"
