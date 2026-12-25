@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T05:42:40+00:00",
+  "generated_at_utc": "2026-12-25T12:37:14+00:00",
   "lookback_hours": 72,
   "items": [
     {
@@ -7,16 +7,6 @@
       "source": "Bank of England",
       "link": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
       "published_utc": "2026-12-23T14:00:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Bank of England statement: Persia International Bank Plc",
-      "source": "Bank of England",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
-      "published_utc": "2026-12-22T09:10:00+00:00",
       "categories": [
         "financial_stability",
         "institutions"
