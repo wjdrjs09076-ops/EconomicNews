@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T20:05:30+00:00",
+  "generated_at_utc": "2026-12-25T00:03:33+00:00",
   "lookback_hours": 72,
   "items": [
     {
@@ -17,16 +17,6 @@
       "source": "Bank of England",
       "link": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
       "published_utc": "2026-12-22T09:10:00+00:00",
-      "categories": [
-        "financial_stability",
-        "institutions"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "source": "Federal Reserve",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-      "published_utc": "2026-12-21T21:00:00+00:00",
       "categories": [
         "financial_stability",
         "institutions"
