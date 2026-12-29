@@ -1,7 +1,16 @@
 {
-  "generated_at_utc": "2026-12-29T13:08:07+00:00",
+  "generated_at_utc": "2026-12-29T20:44:16+00:00",
   "lookback_hours": 72,
   "items": [
+    {
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "published_utc": "2026-12-29T19:00:00+00:00",
+      "categories": [
+        "institutions"
+      ]
+    },
     {
       "title": "Minutes of the Standards Advisory Panel - November 2026",
       "source": "Bank of England",
