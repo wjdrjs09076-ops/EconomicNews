@@ -1,7 +1,16 @@
 {
-  "generated_at_utc": "2026-12-30T16:27:25+00:00",
+  "generated_at_utc": "2026-12-30T22:16:22+00:00",
   "lookback_hours": 72,
   "items": [
+    {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "published_utc": "2026-12-30T19:00:00+00:00",
+      "categories": [
+        "institutions"
+      ]
+    },
     {
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
       "source": "Federal Reserve",
